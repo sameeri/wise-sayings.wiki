@@ -2,7 +2,7 @@
 
 > Talk is cheap, show me the code. - Linus Torvalds
 
-Have you ever heard this quotation? It is one of my favorites. It is so important to demonstrate an idea, instead of just talking about it.
+Have you ever heard this quotation? It is one of my favorites. It is so important to demonstrate something instead of just talking about it. It applies to so many things.
 
 #### Inspiration
 
