@@ -11,3 +11,4 @@ Checklist for the various project elements.
 * Establish a build process
 * Coding style
 * Conventional code commits
+* How to docs? 
