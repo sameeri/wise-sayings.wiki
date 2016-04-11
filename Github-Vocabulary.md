@@ -6,7 +6,7 @@ It is a list of `terms` & `phrases` that one may hear everyday!
 
 ### [GitHub Flow] (https://guides.github.com/introduction/flow/)
 
-#### Picked up from **Create a branch**
+#### Create a branch
 
 * Branching exists to help setup a workflow
 * Branching is a core concept of `git`
