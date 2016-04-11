@@ -6,6 +6,8 @@ It is a list of `terms` & `phrases` that one may hear everyday!
 
 ### [GitHub Flow] (https://guides.github.com/introduction/flow/)
 
+* lightweight, branch-based workflow
+
 #### Create a branch
 
 * Branching exists to help setup a workflow
