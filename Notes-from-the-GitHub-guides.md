@@ -1,6 +1,10 @@
 Saibaba Vinayakaya Namaha!
 ------- ------------------
 
+If you are a beginner then for all it's worth you should familiarize yourself with the [GitHub Guides](https://guides.github.com/)
+
+The notes are here to just provide a checklist for you to review. Nothing more!
+
 ### [GitHub Flow] (https://guides.github.com/introduction/flow/)
 
 * lightweight, branch-based workflow
@@ -42,4 +46,13 @@ Saibaba Vinayakaya Namaha!
 * If you're using a [Fork & Pull Model](https://help.github.com/articles/using-pull-requests/), Pull Requests provide a way to notify project maintainers about the changes you'd like them to consider. 
 * If you're using a [Shared Repository Model](https://help.github.com/articles/using-pull-requests/), Pull Requests help start code review and conversation about proposed changes before they're merged into the master branch.
 
+#### Discuss and review your code
+
+* Once a Pull Request has been opened, the person or team reviewing your changes may have questions or comments. 
+* Perhaps the coding style doesn't match project guidelines, the change is missing unit tests, or maybe everything looks great and props are in order. 
+* Pull Requests are designed to encourage and capture this type of conversation.
+* Based on the discussion and feedback about your commits, you can change your code & continue to push to your branch. 
+* If someone comments that you forgot to do something or if there is a bug in the code, you can fix it in your branch and push up the change. 
+* GitHub will show your new commits and any additional feedback you may receive in the unified Pull Request view.
+* Since Pull Request comments are written in [Markdown](https://help.github.com/enterprise/11.10.340/user/articles/github-flavored-markdown/), you can embed images and emoji, use pre-formatted text blocks, and other lightweight formatting.
 
