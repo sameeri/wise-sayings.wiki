@@ -1,9 +1,6 @@
 Saibaba Vinayakaya Namaha!
 ------- ------------------
 
-The vocabulary has been aggregated from the [Github Guides](https://guides.github.com/).
-It is a list of `terms` & `phrases` that one may hear everyday!
-
 ### [GitHub Flow] (https://guides.github.com/introduction/flow/)
 
 * lightweight, branch-based workflow
