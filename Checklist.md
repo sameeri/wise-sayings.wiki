@@ -3,7 +3,7 @@ Saibaba Vinayakaya Namaha!
 
 ###Checklist 
 
-The various elements of an OSS project. 
+Given the various elements of an OSS project, Can we repeat this process of establishing the common elements across various projects? And how quickly?
 
 * README.MD
 * CONTRIBUTING.MD
@@ -15,4 +15,3 @@ The various elements of an OSS project.
 * Conventional code commits
 * How to docs? 
 
-Can we repeat this process across various projects? And how quickly?
