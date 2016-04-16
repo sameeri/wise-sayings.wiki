@@ -56,3 +56,18 @@ The notes are here to just provide a checklist for you to review. Nothing more!
 * GitHub will show your new commits and any additional feedback you may receive in the unified Pull Request view.
 * Since Pull Request comments are written in [Markdown](https://help.github.com/enterprise/11.10.340/user/articles/github-flavored-markdown/), you can embed images and emoji, use pre-formatted text blocks, and other lightweight formatting.
 
+#### Deploy
+
+* Once your pull request has been reviewed and the branch passes your tests, you can deploy your changes to verify them in production.
+* If your branch causes issues, you can roll it back by deploying the existing master into production.
+
+(Note: Usually this kind of verification is done against a production like setup, not the actual production, some call it staging)
+
+#### Merge
+
+* Now that your changes have been verified in production, it is time to merge your code into the master branch.
+* Pull Requests preserve a record of the historical changes to your code. 
+* Pull Requests are searchable, they let anyone go back in time to understand why and how a decision was made.
+* By incorporating certain keywords into the text of your Pull Request, you can associate issues with code that can be closed. 
+* When your Pull Request is merged, the related issues are also closed. 
+* For example, entering the phrase Closes #32 would close issue number 32 in the repository. 
