@@ -1,7 +1,9 @@
 Saibaba Vinayakaya Namaha!
 ------- ------------------
 
-Checklist for the various project elements.
+###Checklist 
+
+The various elements of an OSS project. 
 
 * README.MD
 * CONTRIBUTING.MD
@@ -9,6 +11,8 @@ Checklist for the various project elements.
 * LICENSE
 * Establish good labels for issues
 * Establish a build process
-* Coding style
+* Coding style - Any style guide needs to be adopted
 * Conventional code commits
 * How to docs? 
+
+Can we repeat this process across various projects? And how quickly?
