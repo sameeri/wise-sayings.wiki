@@ -1,3 +1,0 @@
-Saibaba Vinayakaya Namaha!
-------- ------------------
-
