@@ -5,13 +5,15 @@ Saibaba Vinayakaya Namaha!
 
 #### API Description
 
-At the moment, the API is pretty simple. This may later grow as need be.
+At the moment, the API specification is pretty simple. 
 
 ```gerkhin
 Given a collection of wise sayings, 
 the api should be able to return `all` sayings
 the api should be able to return a `random` saying
 ```
+
+This may later grow as need be.
 
 #### What does the API return?
 
