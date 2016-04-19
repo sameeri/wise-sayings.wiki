@@ -50,5 +50,5 @@ https://github.com/sindresorhus/awesome-nodejs#weird
 
 |npm|GitHub|
 |---|------|
-|superheroes(https://www.npmjs.com/package/superheroes)|https://github.com/sindresorhus/superheroes|
-|supervillains(https://www.npmjs.com/package/supervillains)|https://github.com/sindresorhus/supervillains|
+|[superheroes](https://www.npmjs.com/package/superheroes)|https://github.com/sindresorhus/superheroes|
+|[supervillains](https://www.npmjs.com/package/supervillains)|https://github.com/sindresorhus/supervillains|
