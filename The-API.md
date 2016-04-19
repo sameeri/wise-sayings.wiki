@@ -58,5 +58,9 @@ https://github.com/sindresorhus/awesome-nodejs#weird
 
 [npm-expansions](https://github.com/npm/npm-expansions) at the top of the [npmjs](https://www.npmjs.com/package/npm-expansions) site randomly generates a `What is n-p-m?` message. 
 
-Maybe, it uses a similar API? 
+Maybe, it uses a similar API? I would assume so!
+
+#### What the commit???
+
+Access [whatthecommit](http://whatthecommit.com/) and just refresh for funny commit messages. You or your team has probably written some of those. 
 
