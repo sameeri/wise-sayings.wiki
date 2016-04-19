@@ -23,7 +23,7 @@ We could also probably add an `abbreviated` field, as can be observed for both t
  "abbreviated": "SRP"
 }
 ```
-and the ['Keep it Simple, Stupid(KISS)`]((https://github.com/sameeri/wise-sayings/blob/master/assets/wall%20pictures/IMG_0143.JPG)) principles.
+and the [`Keep it Simple, Stupid(KISS)`]((https://github.com/sameeri/wise-sayings/blob/master/assets/wall%20pictures/IMG_0143.JPG)) principles.
 
 ```json
 {
