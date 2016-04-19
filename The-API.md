@@ -52,3 +52,11 @@ https://github.com/sindresorhus/awesome-nodejs#weird
 |---|------|
 |[superheroes](https://www.npmjs.com/package/superheroes)|https://github.com/sindresorhus/superheroes|
 |[supervillains](https://www.npmjs.com/package/supervillains)|https://github.com/sindresorhus/supervillains|
+
+
+#### Nicely Played, Mister
+
+[npm-expansions](https://github.com/npm/npm-expansions) at the top of the [npmjs](https://www.npmjs.com/package/npm-expansions) site randomly generates a `What is n-p-m?` message. 
+
+Maybe, it uses a similar API? 
+
