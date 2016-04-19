@@ -1,7 +1,7 @@
-wise-sayings is designed to be an [npm module](https://www.npmjs.com/package/wise-sayings) that a user can install and use accordingly.
-
 Saibaba Vinayakaya Namaha!
 ------- ------------------
+
+`wise-sayings` is designed to be an [npm module](https://www.npmjs.com/package/wise-sayings) that a user can install and use accordingly.
 
 #### API Description
 
@@ -30,7 +30,7 @@ In a consuming node app/module, the usage may be something like
 
 ```js
 
-var wiseSayings = require('wise-sayings`);
+var wiseSayings = require('wise-sayings');
 
 console.log(wiseSayings.all());
 console.log(wiseSayings.random());
