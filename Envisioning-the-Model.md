@@ -7,7 +7,7 @@ Since our wise-sayings idea originated from the [walls](https://github.com/samee
 
 ```json
 {
- "principle: "Choose Descriptive and Unambiguous names",
+ "principle": "Choose Descriptive and Unambiguous names",
  "description": "Names have to reflect what something stands for; its concept. Names have to be precise and spelled out entirely."
 }
 ```
