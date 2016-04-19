@@ -3,7 +3,7 @@ Saibaba Vinayakaya Namaha!
 
 ###Checklist 
 
-Given the various elements of an OSS project, Can we repeat this process of establishing the common elements across various projects? And how quickly?
+Given the various elements of an OSS project, can we repeat this process of establishing the common elements across various projects? And how quickly?
 
 * README.MD
 * CONTRIBUTING.MD
