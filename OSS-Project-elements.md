@@ -11,7 +11,7 @@ Given the various elements of an OSS project, Can we repeat this process of esta
 * LICENSE
 * Establish good labels for issues
 * Establish a build process
-* Coding style - Any style guide needs to be adopted
+* Coding style - Any style guide needs to be adopted?
 * Conventional code commits
 * How to docs? 
 
