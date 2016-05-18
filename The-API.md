@@ -1,7 +1,7 @@
 Saibaba Vinayakaya Namaha!
 ------- ------------------
 
-`wise-sayings` is designed to be an [npm module](https://www.npmjs.com/package/wise-sayings) that a user can install and use accordingly.
+`wise-sayings` is designed to be an [npm package(module)](https://www.npmjs.com/package/wise-sayings) that a user can install and use accordingly.
 
 #### API Description
 
