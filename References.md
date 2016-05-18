@@ -1,4 +1,4 @@
-Ahoy! 
+Ahoy! Dig into these references when needed. Helps me. Maybe, it will help you!
 
 * [node](https://nodejs.org/api/)
 * [npm](https://docs.npmjs.com/)
